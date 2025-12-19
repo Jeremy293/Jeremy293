@@ -1,4 +1,4 @@
-## Hi there 👋
+Pamela to discord /paypal  👋
 
 <!--
 **Jeremy293/Jeremy293** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
